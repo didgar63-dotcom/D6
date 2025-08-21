@@ -1,0 +1,35 @@
+h1,h2,h3{font-family:'Playfair Display', serif}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Luxury theme base */
+:root{
+  --lux-bg: #fdfcf9;
+  --lux-ink: #0b0b0b;
+  --lux-gold: #d4af37;
+  --lux-accent: linear-gradient(135deg,#f9edd6 0%, #fff6e8 100%);
+}
+
+html{direction:rtl;}
+body{font-family:Vazirmatn, system-ui, -apple-system; background:var(--lux-bg); color:var(--lux-ink); -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;}
+
+.header-grad{background:linear-gradient(90deg, rgba(212,175,55,0.06), rgba(240,198,116,0.03)); backdrop-filter: blur(6px);}
+
+.hero-bg{
+  background: radial-gradient( circle at 10% 20%, rgba(212,175,55,0.06), transparent 10%),
+              radial-gradient( circle at 90% 80%, rgba(240,198,116,0.04), transparent 15%);
+}
+
+.card-lux{ background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.65)); border-radius:20px; padding:24px; box-shadow:0 12px 40px rgba(11,11,11,0.08); border:1px solid rgba(11,11,11,0.04); }
+
+.glass{ background: rgba(255,255,255,0.06); border-radius:16px; padding:16px; border:1px solid rgba(255,255,255,0.04); backdrop-filter: blur(6px); }
+
+.btn-gold{ background: linear-gradient(90deg,var(--lux-gold), #f0c674); color:#111; padding:12px 20px; border-radius:14px; font-weight:700; box-shadow: 0 8px 30px rgba(212,175,55,0.12); }
+
+.small-muted{ color: rgba(11,11,11,0.55); font-size:0.9rem; }
+
+.dark .card-lux{ background: linear-gradient(180deg, rgba(16,16,16,0.6), rgba(8,8,8,0.55)); border:1px solid rgba(255,255,255,0.04); color: #e6e9f2; }
+.dark body{ background: linear-gradient(180deg,#0e0e0e,#141414); color:#e6e9f2; }
+.dark .btn-gold{ color:#0b0b0b; box-shadow: 0 8px 30px rgba(240,198,116,0.12); }
